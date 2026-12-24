@@ -80,7 +80,7 @@ Middleware between autonomous AI buyer agents and merchants: machine-readable ca
 
 A drop-in, OpenAI-compatible proxy with a semantic cache, PII redaction, two-stage prompt-injection detection (regex in under 1 ms, then DeBERTa-v3), token-bucket rate limiting, failover and Prometheus metrics.
 
-`FastAPI` `Redis` `Presidio` `Postgres` `Docker` · [**Live demo**](https://llm-shield-five.vercel.app)
+`FastAPI` `Redis` `Presidio` `Postgres` `Docker` · 
 
 </td>
 </tr>
